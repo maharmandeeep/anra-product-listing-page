@@ -1,0 +1,18 @@
+[
+  { "id": 1, "name": "Wireless Headphones", "price": 49.99, "category": "Electronics" },
+  { "id": 2, "name": "Bluetooth Speaker", "price": 34.99, "category": "Electronics" },
+  { "id": 3, "name": "USB-C Hub", "price": 29.99, "category": "Electronics" },
+  { "id": 4, "name": "Mechanical Keyboard", "price": 89.99, "category": "Electronics" },
+  { "id": 5, "name": "Classic White Tee", "price": 14.99, "category": "Clothing" },
+  { "id": 6, "name": "Slim Fit Jeans", "price": 44.99, "category": "Clothing" },
+  { "id": 7, "name": "Wool Sweater", "price": 59.99, "category": "Clothing" },
+  { "id": 8, "name": "Running Shorts", "price": 24.99, "category": "Clothing" },
+  { "id": 9, "name": "Chef's Knife", "price": 39.99, "category": "Kitchen" },
+  { "id": 10, "name": "Cast Iron Skillet", "price": 54.99, "category": "Kitchen" },
+  { "id": 11, "name": "Cutting Board", "price": 19.99, "category": "Kitchen" },
+  { "id": 12, "name": "Pour Over Coffee Set", "price": 32.99, "category": "Kitchen" },
+  { "id": 13, "name": "The Pragmatic Programmer", "price": 34.99, "category": "Books" },
+  { "id": 14, "name": "Clean Code", "price": 29.99, "category": "Books" },
+  { "id": 15, "name": "Designing Data-Intensive Apps", "price": 49.99, "category": "Books" },
+  { "id": 16, "name": "You Don't Know JS", "price": 22.99, "category": "Books" }
+]
